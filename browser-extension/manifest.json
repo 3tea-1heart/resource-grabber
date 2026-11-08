@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "素材捕捉器 · 日常浏览器连接",
+  "version": "0.2.1",
+  "description": "将当前浏览器的已有页面连接到本机素材捕捉器，保留当前书签、历史和登录环境。",
+  "permissions": ["debugger", "tabs", "cookies", "storage", "alarms"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_popup": "popup.html", "default_title": "连接素材捕捉器"}
+}

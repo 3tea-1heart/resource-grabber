@@ -1,0 +1,35 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== uv / 虚拟环境 =====
+.venv/
+
+# ===== 打包与构建产物（发布请上传到 GitHub Releases，勿提交到仓库）=====
+# build.ps1 是打包脚本，需要入库；其余中间产物忽略
+build/*
+!build/build.ps1
+dist/
+
+# ===== 运行时数据 / 测试与下载输出（含浏览器登录态，禁止提交）=====
+work/
+outputs/
+
+# ===== 截图与本地快捷方式 =====
+.screenshots/
+*.lnk
+
+# ===== 编辑器与系统文件 =====
+.idea/
+.vscode/
+.trae/
+Thumbs.db
+.DS_Store
+Desktop.ini

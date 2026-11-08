@@ -1,0 +1,22 @@
+[project]
+name = "resource-grabber"
+version = "0.1.0"
+description = "网页资源捕捉与下载工具：接管本机浏览器，捕捉视频/图片/音频/正文并下载归档"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6>=6.6",
+    "websockets>=13",
+    "httpx>=0.27",
+    "yt-dlp>=2025.1.1",
+    "imageio-ffmpeg>=0.5",
+    "pillow>=10",
+    "trafilatura>=1.9",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.6",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>连接素材捕捉器</title>
+<style>body{font:14px system-ui;width:320px;padding:16px;background:#f5f7fb;color:#172238}h2{font-size:18px}input,button{box-sizing:border-box;width:100%;padding:9px;margin:5px 0}p{line-height:1.6}#status{white-space:pre-wrap}</style>
+<h2>连接当前日常浏览器</h2><p>保留书签、历史和登录状态，无需调试端口。首次或浏览器完全退出后，在桌面软件点击“日常浏览器配对”，输入配对码。浏览器保持运行时可自动重连。</p>
+<input id="code" placeholder="8位配对码" maxlength="8" autocomplete="off"><input id="port" placeholder="软件显示的端口（通常18765）" type="number" min="18765" max="18775">
+<button id="connect">配对 / 重新连接</button><button id="disconnect">停用自动连接</button><p id="status"></p>
+<p>浏览器会在捕捉页面时显示调试提示。不要取消提示；可随时在软件停止捕捉或停用本扩展。</p><script src="popup.js"></script></html>
